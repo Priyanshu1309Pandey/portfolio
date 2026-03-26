@@ -1,0 +1,87 @@
+{
+  "basics": {
+    "name": "Priyanshu Pandey",
+    "title": "Data Scientist | Global Deos R&D @ Unilever",
+    "summary": "Data Scientist with over two years of experience delivering machine learning and data analytics solutions within a global product-driven environment. Experienced in analysing large-scale behavioural and experimental datasets, developing predictive models, and building automated analytics tools that support data-driven product and user experience decisions. Proven ability to collaborate with cross-functional teams to translate complex data into actionable insights, enabling experimentation, performance optimisation, and scalable analytics solutions. Skilled in Python, SQL, statistical modelling, and data visualisation, with a strong focus on improving decision-making through data.",
+    "location": "United Kingdom",
+    "email": "priyanshupandey1309@gmail.com",
+    "phone": "",
+    "links":[
+      "www.linkedin.com/in/priyanshu-pandey-55228316b (LinkedIn)"
+    ]
+  },
+  "experience":[
+    {
+      "company": "Unilever",
+      "role": "CTI Assistant Manager - (Data Scientist)",
+      "dates": "July 2023 - Present (2 years 9 months)",
+      "location": "Leeds",
+      "bullets":[
+        "Part of a 3 years 4 months total tenure at Unilever."
+      ]
+    },
+    {
+      "company": "Unilever",
+      "role": "Data Scientist",
+      "dates": "December 2022 - July 2023 (8 months)",
+      "location": "Leeds, England, United Kingdom",
+      "bullets":[]
+    },
+    {
+      "company": "Paytm",
+      "role": "Front end developer intern",
+      "dates": "June 2019 - July 2019 (2 months)",
+      "location": "Noida, Uttar Pradesh, India",
+      "bullets":[]
+    },
+    {
+      "company": "SRM Hackathon",
+      "role": "Organizer",
+      "dates": "June 2018 - June 2019 (1 year 1 month)",
+      "location": "Chennai Area, India",
+      "bullets":[]
+    }
+  ],
+  "achievements": [],
+  "projects": [],
+  "skills":[
+    {
+      "group": "Top Skills",
+      "items":[
+        "Application Development",
+        "Data Science",
+        "Predictive Modeling",
+        "Data Analysis",
+        "Machine Learning"
+      ]
+    }
+  ],
+  "education":[
+    {
+      "institution": "University of Leeds",
+      "degree": "Master of Science - MS, Data Science and Analytics",
+      "dates": "September 2021 - September 2022"
+    },
+    {
+      "institution": "SRM University",
+      "degree": "BTech - Bachelor of Technology, Information Technology",
+      "dates": "2017 - 2021"
+    }
+  ],
+  "certifications":[
+    "Crash Course On Python",
+    "deep learning workshop",
+    "Introduction to Statistics",
+    "Machine Learning",
+    "AI For Everyone"
+  ],
+  "awards":[
+    "IBM's Databases and SQL for Data Science with Python (with Honors)"
+  ],
+  "extra":[
+    {
+      "category": "Publications",
+      "details": "An Approach of Applying Machine Learning Model in Flight Delay Prediction - A Comparative Analysis"
+    }
+  ]
+}
